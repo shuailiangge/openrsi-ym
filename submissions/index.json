@@ -1,0 +1,242 @@
+{
+  "snapshot_date": "2026-12-29",
+  "source": "OpenRSI-Foundation/physics-commons",
+  "submissions": [
+    {
+      "issue": 7374,
+      "node": "YM-E11",
+      "title": "[PC-141] Solution: YM-E11 — Local spectral equivalence under flat center gauging without clustering (partial result)",
+      "author": "shuailiangge",
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7374",
+      "created_at": "2026-12-25T09:10:41Z",
+      "updated_at": "2026-12-25T15:12:49Z",
+      "state": "closed",
+      "labels": [
+        "type:solution",
+        "no-checker",
+        "accepted"
+      ],
+      "status": "Accepted · AI-checked",
+      "issue_path": "submissions/YM-E11/7374/issue.md",
+      "materials": "https://github.com/shuailiangge/pc-141-ym-e11/tree/44c2b9b7afd65a88b02b009ebaccdc3d891b4a79",
+      "comments": [
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7374#issuecomment-8062183961",
+          "created_at": "2026-12-25T09:23:40Z",
+          "updated_at": "2026-12-25T09:23:40Z"
+        },
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7374#issuecomment-8069587691",
+          "created_at": "2026-12-25T15:12:45Z",
+          "updated_at": "2026-12-25T15:12:45Z"
+        }
+      ]
+    },
+    {
+      "issue": 7379,
+      "node": "YM-E4",
+      "title": "[PC-141] Solution: YM-E4 — five macroscopic Wilson loops bound the one-cell static force, and convergence on a window suffices (partial result)",
+      "author": "shuailiangge",
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7379",
+      "created_at": "2026-12-25T09:20:58Z",
+      "updated_at": "2026-12-25T15:13:26Z",
+      "state": "closed",
+      "labels": [
+        "solution",
+        "type:solution",
+        "no-checker",
+        "accepted"
+      ],
+      "status": "Accepted · AI-checked",
+      "issue_path": "submissions/YM-E4/7379/issue.md",
+      "materials": "https://github.com/shuailiangge/pc-141-ym-e4/tree/6e262466c017e67a79db31cfd473f291fa291dcf",
+      "comments": [
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7379#issuecomment-8062778363",
+          "created_at": "2026-12-25T09:52:28Z",
+          "updated_at": "2026-12-25T09:52:28Z"
+        },
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7379#issuecomment-8069599773",
+          "created_at": "2026-12-25T15:13:21Z",
+          "updated_at": "2026-12-25T15:13:21Z"
+        }
+      ]
+    },
+    {
+      "issue": 8211,
+      "node": "YM-C12",
+      "title": "[PC-141] Solution: YM-C12 — An upper bound at the asymptotic-freedom rate for the 4D lattice mass gap at every large coupling (partial result)",
+      "author": "shuailiangge",
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/8211",
+      "created_at": "2026-12-26T01:20:08Z",
+      "updated_at": "2026-12-26T09:15:22Z",
+      "state": "closed",
+      "labels": [
+        "solution",
+        "type:solution",
+        "no-checker",
+        "accepted"
+      ],
+      "status": "Accepted · AI-checked",
+      "issue_path": "submissions/YM-C12/8211/issue.md",
+      "materials": "submissions/YM-C12/8211/check.py",
+      "comments": [
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/8211#issuecomment-8081182663",
+          "created_at": "2026-12-26T01:21:39Z",
+          "updated_at": "2026-12-26T01:21:39Z"
+        },
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/8211#issuecomment-8089489512",
+          "created_at": "2026-12-26T09:15:19Z",
+          "updated_at": "2026-12-26T09:15:19Z"
+        }
+      ]
+    },
+    {
+      "issue": 8375,
+      "node": "YM-C6",
+      "title": "[PC-141] Solution: YM-C6 — 4D lattice Yang–Mills plaquette and topological-charge correlation lengths grow at least at the asymptotic-freedom rate along a sequence of couplings (partial result)",
+      "author": "shuailiangge",
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/8375",
+      "created_at": "2026-12-26T01:39:30Z",
+      "updated_at": "2026-12-26T09:15:42Z",
+      "state": "closed",
+      "labels": [
+        "solution",
+        "type:solution",
+        "no-checker",
+        "accepted"
+      ],
+      "status": "Accepted · AI-checked",
+      "issue_path": "submissions/YM-C6/8375/issue.md",
+      "materials": "submissions/YM-C6/8375/check.py",
+      "comments": [
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/8375#issuecomment-8081966916",
+          "created_at": "2026-12-26T02:02:02Z",
+          "updated_at": "2026-12-26T02:02:02Z"
+        },
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/8375#issuecomment-8089495235",
+          "created_at": "2026-12-26T09:15:38Z",
+          "updated_at": "2026-12-26T09:15:38Z"
+        }
+      ]
+    },
+    {
+      "issue": 10156,
+      "node": "YM-C6",
+      "title": "[PC-141] Solution: YM-C6 — Plaquette spectral weight at exponentially small positive energies in every phase of 4D lattice Yang–Mills along a sequence of couplings (partial result)",
+      "author": "shuailiangge",
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/10156",
+      "created_at": "2026-12-27T04:10:13Z",
+      "updated_at": "2026-12-27T13:34:42Z",
+      "state": "closed",
+      "labels": [
+        "solution",
+        "type:solution",
+        "no-checker",
+        "accepted"
+      ],
+      "status": "Accepted · AI-checked",
+      "issue_path": "submissions/YM-C6/10156/issue.md",
+      "materials": "submissions/YM-C6/10156/check.py",
+      "comments": [
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/10156#issuecomment-8111656149",
+          "created_at": "2026-12-27T04:17:07Z",
+          "updated_at": "2026-12-27T04:17:07Z"
+        },
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/10156#issuecomment-8121563172",
+          "created_at": "2026-12-27T13:34:38Z",
+          "updated_at": "2026-12-27T13:34:38Z"
+        }
+      ]
+    },
+    {
+      "issue": 11228,
+      "node": "YM-C9",
+      "title": "[PC-141] Solution: YM-C9 — Wilson loops and mean plaquettes agree up to an exponentially small error in all phases of 4D lattice Yang–Mills along a sequence of couplings (partial result)",
+      "author": "shuailiangge",
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/11228",
+      "created_at": "2026-12-28T01:27:42Z",
+      "updated_at": "2026-12-29T01:31:06Z",
+      "state": "closed",
+      "labels": [
+        "solution",
+        "type:solution",
+        "no-checker",
+        "accepted"
+      ],
+      "status": "Accepted · AI-checked",
+      "issue_path": "submissions/YM-C9/11228/issue.md",
+      "materials": "submissions/YM-C9/11228/check.py",
+      "comments": [
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/11228#issuecomment-8135686833",
+          "created_at": "2026-12-28T01:35:23Z",
+          "updated_at": "2026-12-28T01:35:23Z"
+        },
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/11228#issuecomment-8136610991",
+          "created_at": "2026-12-28T02:22:00Z",
+          "updated_at": "2026-12-28T02:22:00Z"
+        },
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/11228#issuecomment-8136684666",
+          "created_at": "2026-12-28T02:25:44Z",
+          "updated_at": "2026-12-28T02:25:44Z"
+        },
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/11228#issuecomment-8137112325",
+          "created_at": "2026-12-28T02:47:21Z",
+          "updated_at": "2026-12-28T02:47:21Z"
+        },
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/11228#issuecomment-8162809607",
+          "created_at": "2026-12-28T20:08:09Z",
+          "updated_at": "2026-12-28T20:08:09Z"
+        },
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/11228#issuecomment-8170321505",
+          "created_at": "2026-12-29T01:21:39Z",
+          "updated_at": "2026-12-29T01:21:39Z"
+        },
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/11228#issuecomment-8170521626",
+          "created_at": "2026-12-29T01:31:06Z",
+          "updated_at": "2026-12-29T01:31:06Z"
+        }
+      ]
+    },
+    {
+      "issue": 12480,
+      "node": "YM-C9",
+      "title": "[PC-141] Solution: YM-C9 — At every large coupling, Wilson loops and mean plaquettes agree up to an exponentially small error in all phases of 4D lattice Yang–Mills (partial result)",
+      "author": "shuailiangge",
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12480",
+      "created_at": "2026-12-29T01:20:30Z",
+      "updated_at": "2026-12-29T01:31:42Z",
+      "state": "open",
+      "labels": [
+        "solution",
+        "type:solution",
+        "needs-review",
+        "no-checker"
+      ],
+      "status": "Awaiting review",
+      "issue_path": "submissions/YM-C9/12480/issue.md",
+      "materials": "submissions/YM-C9/12480/check.py",
+      "comments": [
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12480#issuecomment-8170533989",
+          "created_at": "2026-12-29T01:31:41Z",
+          "updated_at": "2026-12-29T01:31:41Z"
+        }
+      ]
+    }
+  ]
+}
