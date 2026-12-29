@@ -33,11 +33,11 @@ no checking program for this problem
 
 ### Materials
 
-Pinned commit 44c2b9b7afd65a88b02b009ebaccdc3d891b4a79: https://github.com/shuailiangge/pc-141-ym-e11/tree/44c2b9b7afd65a88b02b009ebaccdc3d891b4a79
+Pinned commit 0333c6d6164a9c081a42e0d2458952ee9b2b4abf: https://github.com/shuailiangge/openrsi-ym/tree/0333c6d6164a9c081a42e0d2458952ee9b2b4abf/submissions/YM-E11/7374/materials
 
-- Proof: https://github.com/shuailiangge/pc-141-ym-e11/blob/44c2b9b7afd65a88b02b009ebaccdc3d891b4a79/proof.pdf
-- Comparison with #6411 and #7291: https://github.com/shuailiangge/pc-141-ym-e11/blob/44c2b9b7afd65a88b02b009ebaccdc3d891b4a79/COMPARISON.md
-- Research log: https://github.com/shuailiangge/pc-141-ym-e11/blob/44c2b9b7afd65a88b02b009ebaccdc3d891b4a79/log.md
+- Proof: https://github.com/shuailiangge/openrsi-ym/blob/0333c6d6164a9c081a42e0d2458952ee9b2b4abf/submissions/YM-E11/7374/materials/proof.pdf
+- Comparison with #6411 and #7291: https://github.com/shuailiangge/openrsi-ym/blob/0333c6d6164a9c081a42e0d2458952ee9b2b4abf/submissions/YM-E11/7374/materials/COMPARISON.md
+- Research log: https://github.com/shuailiangge/openrsi-ym/blob/0333c6d6164a9c081a42e0d2458952ee9b2b4abf/submissions/YM-E11/7374/materials/log.md
 
 ### AI trajectory
 

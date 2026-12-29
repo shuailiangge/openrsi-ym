@@ -9,7 +9,7 @@
       "author": "shuailiangge",
       "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7374",
       "created_at": "2026-12-25T09:10:41Z",
-      "updated_at": "2026-12-25T15:12:49Z",
+      "updated_at": "2026-12-29T02:19:30Z",
       "state": "closed",
       "labels": [
         "type:solution",
@@ -18,7 +18,7 @@
       ],
       "status": "Accepted · AI-checked",
       "issue_path": "submissions/YM-E11/7374/issue.md",
-      "materials": "https://github.com/shuailiangge/pc-141-ym-e11/tree/44c2b9b7afd65a88b02b009ebaccdc3d891b4a79",
+      "materials": "https://github.com/shuailiangge/openrsi-ym/tree/0333c6d6164a9c081a42e0d2458952ee9b2b4abf/submissions/YM-E11/7374/materials",
       "comments": [
         {
           "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7374#issuecomment-8062183961",
@@ -31,7 +31,8 @@
           "updated_at": "2026-12-25T15:12:45Z"
         }
       ],
-      "local_materials": "submissions/YM-E11/7374/materials"
+      "local_materials": "submissions/YM-E11/7374/materials",
+      "original_materials": "https://github.com/shuailiangge/pc-141-ym-e11/tree/44c2b9b7afd65a88b02b009ebaccdc3d891b4a79"
     },
     {
       "issue": 7379,
@@ -40,7 +41,7 @@
       "author": "shuailiangge",
       "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7379",
       "created_at": "2026-12-25T09:20:58Z",
-      "updated_at": "2026-12-25T15:13:26Z",
+      "updated_at": "2026-12-29T02:19:35Z",
       "state": "closed",
       "labels": [
         "solution",
@@ -50,7 +51,7 @@
       ],
       "status": "Accepted · AI-checked",
       "issue_path": "submissions/YM-E4/7379/issue.md",
-      "materials": "https://github.com/shuailiangge/pc-141-ym-e4/tree/6e262466c017e67a79db31cfd473f291fa291dcf",
+      "materials": "https://github.com/shuailiangge/openrsi-ym/tree/0333c6d6164a9c081a42e0d2458952ee9b2b4abf/submissions/YM-E4/7379/materials",
       "comments": [
         {
           "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7379#issuecomment-8062778363",
@@ -63,7 +64,8 @@
           "updated_at": "2026-12-25T15:13:21Z"
         }
       ],
-      "local_materials": "submissions/YM-E4/7379/materials"
+      "local_materials": "submissions/YM-E4/7379/materials",
+      "original_materials": "https://github.com/shuailiangge/pc-141-ym-e4/tree/6e262466c017e67a79db31cfd473f291fa291dcf"
     },
     {
       "issue": 8211,

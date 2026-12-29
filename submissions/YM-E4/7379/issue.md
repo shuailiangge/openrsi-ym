@@ -32,11 +32,11 @@ no checking program for this problem
 
 ### Materials
 
-https://github.com/shuailiangge/pc-141-ym-e4/tree/6e262466c017e67a79db31cfd473f291fa291dcf
+https://github.com/shuailiangge/openrsi-ym/tree/0333c6d6164a9c081a42e0d2458952ee9b2b4abf/submissions/YM-E4/7379/materials
 
 ### AI trajectory
 
-Work log: https://github.com/shuailiangge/pc-141-ym-e4/blob/6e262466c017e67a79db31cfd473f291fa291dcf/log.md. No full trajectory is attached.
+Work log: https://github.com/shuailiangge/openrsi-ym/blob/0333c6d6164a9c081a42e0d2458952ee9b2b4abf/submissions/YM-E4/7379/materials/log.md. No full trajectory is attached.
 
 ### Sources used
 
