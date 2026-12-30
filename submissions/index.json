@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-30",
+  "snapshot_date": "2026-12-31",
   "source": "OpenRSI-Foundation/physics-commons",
   "submissions": [
     {
@@ -259,14 +259,14 @@
       "author": "shuailiangge",
       "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12974",
       "created_at": "2026-12-29T03:43:40Z",
-      "updated_at": "2026-12-29T04:00:02Z",
-      "state": "open",
+      "updated_at": "2026-12-29T19:14:53Z",
+      "state": "closed",
       "labels": [
         "type:solution",
-        "needs-review",
-        "no-checker"
+        "no-checker",
+        "accepted"
       ],
-      "status": "Awaiting review",
+      "status": "Accepted · AI-checked",
       "issue_path": "submissions/YM-E1/12974/issue.md",
       "materials": "submissions/YM-E1/12974/check.py",
       "comments": [
@@ -274,6 +274,11 @@
           "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12974#issuecomment-8173650742",
           "created_at": "2026-12-29T04:00:01Z",
           "updated_at": "2026-12-29T04:00:01Z"
+        },
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12974#issuecomment-8196908684",
+          "created_at": "2026-12-29T19:14:47Z",
+          "updated_at": "2026-12-29T19:14:47Z"
         }
       ]
     },
@@ -284,12 +289,42 @@
       "author": "shuailiangge",
       "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/14068",
       "created_at": "2026-12-29T18:18:12Z",
-      "updated_at": "2026-12-29T18:18:12Z",
+      "updated_at": "2026-12-30T04:59:17Z",
+      "state": "closed",
+      "labels": [
+        "type:solution",
+        "no-checker",
+        "accepted"
+      ],
+      "status": "Accepted · AI-checked",
+      "issue_path": "submissions/YM-E1/14068/issue.md",
+      "materials": "submissions/YM-E1/14068/check.py",
+      "comments": [
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/14068#issuecomment-8195613380",
+          "created_at": "2026-12-29T18:27:21Z",
+          "updated_at": "2026-12-29T18:27:21Z"
+        },
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/14068#issuecomment-8210492164",
+          "created_at": "2026-12-30T04:59:13Z",
+          "updated_at": "2026-12-30T04:59:13Z"
+        }
+      ]
+    },
+    {
+      "issue": 15497,
+      "node": "YM-E8",
+      "title": "[PC-141] Solution: YM-E8 — Neutral heat traces control whole Wilson time slabs even with collapsing electric gaps",
+      "author": "shuailiangge",
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15497",
+      "created_at": "2026-12-30T18:21:22Z",
+      "updated_at": "2026-12-30T18:21:22Z",
       "state": "open",
       "labels": [],
       "status": "Awaiting review",
-      "issue_path": "submissions/YM-E1/14068/issue.md",
-      "materials": "submissions/YM-E1/14068/check.py",
+      "issue_path": "submissions/YM-E8/15497/issue.md",
+      "materials": "submissions/YM-E8/15497/check.py",
       "comments": []
     }
   ]
