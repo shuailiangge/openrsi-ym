@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-31",
+  "snapshot_date": "2027-01-01",
   "source": "OpenRSI-Foundation/physics-commons",
   "submissions": [
     {
@@ -319,12 +319,42 @@
       "author": "shuailiangge",
       "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15497",
       "created_at": "2026-12-30T18:21:22Z",
-      "updated_at": "2026-12-30T18:21:22Z",
+      "updated_at": "2026-12-30T20:59:19Z",
+      "state": "closed",
+      "labels": [
+        "type:solution",
+        "no-checker",
+        "accepted"
+      ],
+      "status": "Accepted · AI-checked",
+      "issue_path": "submissions/YM-E8/15497/issue.md",
+      "materials": "submissions/YM-E8/15497/check.py",
+      "comments": [
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15497#issuecomment-8230700452",
+          "created_at": "2026-12-30T18:30:56Z",
+          "updated_at": "2026-12-30T18:30:56Z"
+        },
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15497#issuecomment-8234494604",
+          "created_at": "2026-12-30T20:59:16Z",
+          "updated_at": "2026-12-30T20:59:16Z"
+        }
+      ]
+    },
+    {
+      "issue": 16740,
+      "node": "YM-E8",
+      "title": "[PC-141] Solution: YM-E8 — From slab total variation to uniform control of all periodic L² tests by first occurrences",
+      "author": "shuailiangge",
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16740",
+      "created_at": "2026-12-31T18:48:39Z",
+      "updated_at": "2026-12-31T18:48:39Z",
       "state": "open",
       "labels": [],
       "status": "Awaiting review",
-      "issue_path": "submissions/YM-E8/15497/issue.md",
-      "materials": "submissions/YM-E8/15497/check.py",
+      "issue_path": "submissions/YM-E8/16740/issue.md",
+      "materials": "submissions/YM-E8/16740/check.py",
       "comments": []
     }
   ]
