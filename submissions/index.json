@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2027-01-01",
+  "snapshot_date": "2027-01-02",
   "source": "OpenRSI-Foundation/physics-commons",
   "submissions": [
     {
@@ -9,7 +9,7 @@
       "author": "shuailiangge",
       "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7374",
       "created_at": "2026-12-25T09:10:41Z",
-      "updated_at": "2026-12-29T02:19:30Z",
+      "updated_at": "2027-01-01T04:37:03Z",
       "state": "closed",
       "labels": [
         "type:solution",
@@ -29,6 +29,16 @@
           "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7374#issuecomment-8069587691",
           "created_at": "2026-12-25T15:12:45Z",
           "updated_at": "2026-12-25T15:12:45Z"
+        },
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7374#issuecomment-8273074610",
+          "created_at": "2027-01-01T04:30:48Z",
+          "updated_at": "2027-01-01T04:30:48Z"
+        },
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7374#issuecomment-8273170902",
+          "created_at": "2027-01-01T04:37:03Z",
+          "updated_at": "2027-01-01T04:37:03Z"
         }
       ],
       "local_materials": "submissions/YM-E11/7374/materials",
@@ -41,7 +51,7 @@
       "author": "shuailiangge",
       "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7379",
       "created_at": "2026-12-25T09:20:58Z",
-      "updated_at": "2026-12-29T02:19:35Z",
+      "updated_at": "2027-01-01T04:37:04Z",
       "state": "closed",
       "labels": [
         "solution",
@@ -62,6 +72,16 @@
           "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7379#issuecomment-8069599773",
           "created_at": "2026-12-25T15:13:21Z",
           "updated_at": "2026-12-25T15:13:21Z"
+        },
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7379#issuecomment-8273075417",
+          "created_at": "2027-01-01T04:30:51Z",
+          "updated_at": "2027-01-01T04:30:51Z"
+        },
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7379#issuecomment-8273171253",
+          "created_at": "2027-01-01T04:37:04Z",
+          "updated_at": "2027-01-01T04:37:04Z"
         }
       ],
       "local_materials": "submissions/YM-E4/7379/materials",
@@ -349,12 +369,42 @@
       "author": "shuailiangge",
       "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16740",
       "created_at": "2026-12-31T18:48:39Z",
-      "updated_at": "2026-12-31T18:48:39Z",
+      "updated_at": "2026-12-31T20:56:14Z",
+      "state": "closed",
+      "labels": [
+        "type:solution",
+        "no-checker",
+        "accepted"
+      ],
+      "status": "Accepted · AI-checked",
+      "issue_path": "submissions/YM-E8/16740/issue.md",
+      "materials": "submissions/YM-E8/16740/check.py",
+      "comments": [
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16740#issuecomment-8263060968",
+          "created_at": "2026-12-31T19:06:37Z",
+          "updated_at": "2026-12-31T19:06:37Z"
+        },
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16740#issuecomment-8265238661",
+          "created_at": "2026-12-31T20:56:10Z",
+          "updated_at": "2026-12-31T20:56:10Z"
+        }
+      ]
+    },
+    {
+      "issue": 18630,
+      "node": "YM-E8",
+      "title": "[PC-141] Solution: YM-E8 — Removing a block holonomy deformation from the neutral Wilson heat trace at fixed aspect ratio",
+      "author": "shuailiangge",
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/18630",
+      "created_at": "2027-01-01T18:43:12Z",
+      "issue_path": "submissions/YM-E8/18630/issue.md",
+      "materials": "submissions/YM-E8/18630/check.py",
+      "updated_at": "2027-01-01T18:43:12Z",
       "state": "open",
       "labels": [],
       "status": "Awaiting review",
-      "issue_path": "submissions/YM-E8/16740/issue.md",
-      "materials": "submissions/YM-E8/16740/check.py",
       "comments": []
     }
   ]
