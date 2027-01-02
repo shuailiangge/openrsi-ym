@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2027-01-02",
+  "snapshot_date": "2027-01-03",
   "source": "OpenRSI-Foundation/physics-commons",
   "submissions": [
     {
@@ -401,10 +401,40 @@
       "created_at": "2027-01-01T18:43:12Z",
       "issue_path": "submissions/YM-E8/18630/issue.md",
       "materials": "submissions/YM-E8/18630/check.py",
-      "updated_at": "2027-01-01T18:43:12Z",
+      "updated_at": "2027-01-02T00:56:32Z",
+      "state": "closed",
+      "labels": [
+        "type:solution",
+        "no-checker",
+        "accepted"
+      ],
+      "status": "Accepted · AI-checked",
+      "comments": [
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/18630#issuecomment-8288235333",
+          "created_at": "2027-01-01T18:44:14Z",
+          "updated_at": "2027-01-01T18:44:14Z"
+        },
+        {
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/18630#issuecomment-8295189565",
+          "created_at": "2027-01-02T00:56:29Z",
+          "updated_at": "2027-01-02T00:56:29Z"
+        }
+      ]
+    },
+    {
+      "issue": 21824,
+      "node": "YM-E1",
+      "title": "[PC-141] Solution: YM-E1 and YM-E7 — A two-cube test using only the periodic neutral sector for SU(p) at prime p",
+      "author": "shuailiangge",
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/21824",
+      "created_at": "2027-01-02T18:31:47Z",
+      "updated_at": "2027-01-02T18:31:47Z",
       "state": "open",
       "labels": [],
       "status": "Awaiting review",
+      "issue_path": "submissions/YM-E1/21824/issue.md",
+      "materials": "submissions/YM-E1/21824/check.py",
       "comments": []
     }
   ]
